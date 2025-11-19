@@ -1,0 +1,5 @@
+{
+  "name": "3D LEGO Editor",
+  "description": "A 3D LEGO-style editor powered by Gemini 2.5. Build freely or ask the AI to generate structures for you.",
+  "requestFramePermissions": []
+}
